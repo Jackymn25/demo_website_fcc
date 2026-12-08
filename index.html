@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demo video of the Federated Compute Coordinator scheduling traffic-video jobs across GPU workers.">
+  <title>Federated Compute Coordinator Demo</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #101e32;
+      background: #f5f8fc;
+    }
+
+    body { margin: 0; }
+
+    main {
+      width: min(100% - 2rem, 62rem);
+      margin-inline: auto;
+      padding-block: clamp(1.75rem, 5vw, 3.75rem);
+    }
+
+    header { margin-bottom: 1.5rem; }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 7vw, 4rem);
+      line-height: 1.05;
+      letter-spacing: -.045em;
+    }
+
+    .summary {
+      margin: .75rem 0 0;
+      color: #475770;
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      line-height: 1.5;
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: .65rem;
+      background: #101e32;
+    }
+
+    .video-link { margin: .85rem 0 0; }
+    .about { margin: 1.5rem 0 0; line-height: 1.6; }
+    .credits { margin: 2rem 0 0; color: #475770; font-size: .85rem; line-height: 1.5; }
+    .credits h2 { font-size: .95rem; margin: 0 0 .4rem; color: #101e32; }
+    .credits ul { margin: 0; padding-left: 1.1rem; }
+    a { color: #23579a; text-underline-offset: .2em; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Federated Compute Coordinator Demo</h1>
+      <p class="summary">Scheduling traffic-video jobs across 10 GPU workers</p>
+    </header>
+
+    <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="Federated Compute Coordinator demo video">
+      <source src="fcc-demo.mp4" type="video/mp4">
+      <a href="fcc-demo.mp4">Open the demo video</a>
+    </video>
+    <p class="video-link"><a href="fcc-demo.mp4">Open video directly</a></p>
+
+    <p class="about">
+      The coordinator leases 48 video-analysis jobs from three traffic cameras to 10 GPU workers,
+      which count vehicles in each clip. Events are replayed from the coordinator log.
+      Team project, University of Toronto.
+      Code: <a href="https://github.com/CSC392-CSC492-Building-AI-ML-systems/Federated-Compute-Coordinator-Scheduling">GitHub repository</a>.
+    </p>
+
+    <section class="credits" aria-label="Credits">
+      <h2>Credits</h2>
+      <ul>
+        <li>Footage: <a href="https://commons.wikimedia.org/wiki/File:Wicker_Park_intersection_changes.webm">Wicker Park intersection changes</a> by Steven Vance, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>;
+          <a href="https://commons.wikimedia.org/wiki/File:Congested_traffic_on_the_Dan_Ryan_Expy_(10x_timelapse)_-_April_2026.webm">Congested traffic on the Dan Ryan Expy</a> by AlphaBeta135, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>;
+          <a href="https://commons.wikimedia.org/wiki/File:Street_traffic.webm">Street traffic</a> by YouTube Editor, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
+          Footage is excerpted and annotated with vehicle detections.</li>
+        <li>Vehicle detector: <a href="https://github.com/opencv/opencv_zoo/tree/main/models/object_detection_yolox">YOLOX-S, OpenCV Zoo</a>, Apache-2.0.</li>
+        <li>Lower-third graphics: <a href="https://github.com/TuomoKu/SPX-GC/tree/8758a39064e59763fab4db0909853d51fa208aa2/ASSETS/templates/softpix/html/Template_Pack_1.4.0">SPX Graphics Template Pack 1.4.0</a>, Tuomo Kulomaa and SPX Graphics, MIT.</li>
+        <li>Dashboard layout: <a href="https://github.com/tabler/tabler/tree/v1.0.0-beta17">Tabler v1.0.0-beta17</a>, the Tabler Authors, MIT.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
